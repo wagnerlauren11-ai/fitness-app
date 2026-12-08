@@ -71,7 +71,7 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - [x] 2.3 Repository created in the Fitness App folder, first version saved
 - [x] 2.4 Published to GitHub: github.com/wagnerlauren11-ai/fitness-app (public)
 - [x] 2.5 GitHub Pages on: https://wagnerlauren11-ai.github.io/fitness-app/
-- [x] 6.1 App added to your iPhone home screen
+- [x] 6.1 App added to your iPhone home screen as "L Fitness"
 - [x] 6.2 Terracotta app icon (heart, dumbbell, water drop) and full-screen app settings
 - [x] 3.1 Homepage: Water, Health, Exercise
 - [x] 3.2 Exercise page: Push, Pull, Legs, Core, Endurance, Walking, Yoga, Fitness class, Calisthenics
