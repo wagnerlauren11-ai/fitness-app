@@ -47,7 +47,7 @@ function homePage() {
     <div class="tiles">
       <button class="tile water" onclick="go('/water')">
         <span class="icon">💧</span>
-        <span><span class="label">Water</span><span class="sub">Daily goal and quick add</span></span>
+        <span><span class="label">Water</span><span class="sub">${waterTotal()} of ${waterGoal().total} oz today</span></span>
         <span class="chev">›</span>
       </button>
       <button class="tile health" onclick="go('/health')">
@@ -92,12 +92,12 @@ function comingSoon(title, back, backText, note) {
 }
 
 // ---------- router ----------
-function render() {
+function render(keepScroll = false) {
   const path = location.hash.replace(/^#/, "") || "/";
   let html;
   if (path === "/") html = homePage();
   else if (path === "/exercise") html = exercisePage();
-  else if (path === "/water") html = comingSoon("Water", "/", "Home", "Checklist step 4.1");
+  else if (path === "/water") html = waterPage();
   else if (path === "/health") html = comingSoon("Health", "/", "Home", "Blood pressure (4.2) and weight (4.3)");
   else if (path.startsWith("/exercise/")) {
     const t = EXERCISE_TYPES.find(x => x.id === path.split("/")[2]);
@@ -105,10 +105,10 @@ function render() {
              : homePage();
   } else html = homePage();
   app.innerHTML = html;
-  window.scrollTo(0, 0);
+  if (!keepScroll) window.scrollTo(0, 0);
 }
 
-window.addEventListener("hashchange", render);
+window.addEventListener("hashchange", () => render());
 
 fetch("data/exercises.json")
   .then(r => r.json())

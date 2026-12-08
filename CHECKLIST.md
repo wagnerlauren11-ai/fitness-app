@@ -3,19 +3,19 @@
 Say **"what's next"** at any time to get the next step (or 3 options to pick from).
 
 ## Progress
-**Overall: 22 / 38 steps (58%)**
-`████████████░░░░░░░░` 58%
+**Overall: 24 / 38 steps (63%)**
+`█████████████░░░░░░░` 63%
 
 | Group | Done |
 |---|---|
 | 1. Plan & Design | ✅ 11 / 11 |
 | 2. GitHub Setup | ✅ 5 / 5 |
 | 3. Build the Basics | ✅ 4 / 4 |
-| 4. Build the Trackers | 0 / 11 |
-| 5. Your Data | 0 / 3 |
+| 4. Build the Trackers | 1 / 11 |
+| 5. Your Data | 1 / 3 |
 | 6. On Your Phone | 2 / 4 |
 
-**Current step:** Learn to push updates, then 4.1 Water tracker
+**Current step:** Push the Water tracker, then 4.3 Weight tracker
 
 ---
 
@@ -29,7 +29,6 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 ✅ All basics done!
 
 ## 4. Build the Trackers
-- [ ] 4.1 Water tracker
 - [ ] 4.2 Blood pressure tracker: color-coded Low / Average / High (ranges you set yourself), plus a "How are you feeling?" question (Good / Okay / Bad)
 - [ ] 4.3 Weight tracker (Health tab); latest weight sets the water goal and bodyweight mastery targets
 - [ ] 4.4 Push / Pull / Legs tracker with baseline, introduced, mastered
@@ -42,7 +41,6 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - [ ] 4.11 Blood pressure trends: when BP is low by time of day, how water and exercise affect it, and how you felt at each range
 
 ## 5. Your Data
-- [ ] 5.1 Save entries on your phone so nothing is lost when you close the app
 - [ ] 5.2 Backup / export your data
 - [ ] 5.3 Bring in your old data from Numbers (optional)
 
@@ -73,6 +71,8 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - [x] 2.5 GitHub Pages on: https://wagnerlauren11-ai.github.io/fitness-app/
 - [x] 6.1 App added to your iPhone home screen as "L Fitness"
 - [x] 6.2 Terracotta app icon (heart, dumbbell, water drop) and full-screen app settings
+- [x] 4.1 Water tracker: goal ring (weight ÷ 2 + workout bonus), +8/+12/+16/+24 and Other, undo, today's list, this-week bars
+- [x] 5.1 Entries save on your phone (nothing uploaded)
 - [x] 3.1 Homepage: Water, Health, Exercise
 - [x] 3.2 Exercise page: Push, Pull, Legs, Core, Endurance, Walking, Yoga, Fitness class, Calisthenics
 - [x] 3.3 Back buttons and page switching
