@@ -3,19 +3,19 @@
 Say **"what's next"** at any time to get the next step (or 3 options to pick from).
 
 ## Progress
-**Overall: 17 / 37 steps (46%)**
-`█████████░░░░░░░░░░░` 46%
+**Overall: 18 / 37 steps (49%)**
+`██████████░░░░░░░░░░` 49%
 
 | Group | Done |
 |---|---|
 | 1. Plan & Design | ✅ 11 / 11 |
-| 2. GitHub Setup | 2 / 5 |
+| 2. GitHub Setup | 3 / 5 |
 | 3. Build the Basics | ✅ 4 / 4 |
 | 4. Build the Trackers | 0 / 11 |
 | 5. Your Data | 0 / 3 |
 | 6. On Your Phone | 0 / 3 |
 
-**Current step:** 2.3 Create the app's repository
+**Current step:** 2.4 Publish to GitHub
 
 ---
 
@@ -23,7 +23,6 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 ✅ All planning done!
 
 ## 2. GitHub Setup
-- [ ] 2.3 Create the app's repository (its home on GitHub)
 - [ ] 2.4 Upload ("push") the project for the first time
 - [ ] 2.5 Turn on GitHub Pages so the app has a web address
 
@@ -70,7 +69,8 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - [x] 1.9 Water: goal = last weight ÷ 2 (+12 oz per 30 min workout); buttons +8 cup, +12 glass, +16 bottle, +24 large bottle, plus Other (type any amount)
 - [x] 1.10 Muscle group pictures: 15 Terracotta body diagrams drawn (images/muscles)
 - [x] 2.1 GitHub account ready (username: wagnerlauren11-ai)
-- [x] 2.2 GitHub Desktop installed and signed in
+- [x] 2.2 GitHub Desktop installed and signed in (private noreply email set)
+- [x] 2.3 Repository created in the Fitness App folder, first version saved
 - [x] 3.1 Homepage: Water, Health, Exercise
 - [x] 3.2 Exercise page: Push, Pull, Legs, Core, Endurance, Walking, Yoga, Fitness class, Calisthenics
 - [x] 3.3 Back buttons and page switching
