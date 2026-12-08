@@ -1,0 +1,83 @@
+/* Terracotta theme (from data/theme.json) */
+:root {
+  --bg: #FAF3EE;
+  --text: #4E2214;
+  --text-soft: #8A5A44;
+  --tile-text: #3A170C;
+  --water: #EBC9B6;
+  --health: #DDA587;
+  --exercise: #C97F5A;
+  --card: #FFFFFF;
+  --line: #EBD7CA;
+  --radius: 18px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#app {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: calc(env(safe-area-inset-top) + 20px) 20px calc(env(safe-area-inset-bottom) + 32px);
+  min-height: 100vh;
+}
+
+/* Header */
+.date { font-size: 15px; color: var(--text-soft); margin: 8px 0 2px; }
+h1 { font-size: 30px; font-weight: 700; margin: 0 0 24px; letter-spacing: -0.5px; }
+h2 { font-size: 13px; font-weight: 600; color: var(--text-soft); text-transform: uppercase; letter-spacing: 0.6px; margin: 28px 0 10px; }
+
+/* Back button */
+.back {
+  display: inline-flex; align-items: center; gap: 4px;
+  background: none; border: none; padding: 6px 0; margin: 0 0 4px;
+  color: var(--text-soft); font-size: 17px; cursor: pointer;
+}
+.back:active { opacity: 0.6; }
+
+/* Big homepage tiles */
+.tiles { display: grid; gap: 14px; }
+.tile {
+  display: flex; align-items: center; gap: 16px;
+  width: 100%; padding: 22px 20px;
+  border: none; border-radius: var(--radius);
+  color: var(--tile-text); text-align: left; cursor: pointer;
+  transition: transform 0.1s ease;
+}
+.tile:active { transform: scale(0.98); }
+.tile .icon { font-size: 34px; line-height: 1; }
+.tile .label { font-size: 22px; font-weight: 700; display: block; }
+.tile .sub { font-size: 14px; opacity: 0.8; display: block; margin-top: 2px; }
+.tile .chev { margin-left: auto; font-size: 22px; opacity: 0.6; }
+.tile.water { background: var(--water); }
+.tile.health { background: var(--health); }
+.tile.exercise { background: var(--exercise); }
+
+/* Smaller list rows (exercise types) */
+.list { display: grid; gap: 10px; }
+.row {
+  display: flex; align-items: center; gap: 14px;
+  width: 100%; padding: 14px 16px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  color: var(--text); text-align: left; cursor: pointer;
+}
+.row:active { background: #F5E8DF; }
+.row .icon { font-size: 26px; width: 34px; text-align: center; }
+.row .label { font-size: 17px; font-weight: 600; display: block; }
+.row .sub { font-size: 13px; color: var(--text-soft); display: block; margin-top: 1px; }
+.row .chev { margin-left: auto; color: var(--text-soft); font-size: 20px; }
+
+/* Placeholder for screens not built yet */
+.soon {
+  background: var(--card); border: 1px dashed var(--line); border-radius: var(--radius);
+  padding: 28px 20px; text-align: center; color: var(--text-soft); font-size: 15px;
+}
+.soon strong { display: block; color: var(--text); font-size: 17px; margin-bottom: 4px; }

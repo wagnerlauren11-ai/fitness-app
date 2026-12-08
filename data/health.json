@@ -1,0 +1,103 @@
+{
+  "note": "Health tab trackers. Fields can be edited in the app later.",
+  "bloodPressure": {
+    "fields": [
+      "date",
+      "time",
+      "systolic (top number)",
+      "diastolic (bottom number)",
+      "pulse (bpm)",
+      "time of day",
+      "arm (left/right)",
+      "how I'm feeling",
+      "notes"
+    ],
+    "trends": [
+      "When BP is low by time of day",
+      "BP vs. water intake that day (and the day before)",
+      "BP vs. exercise that day (type and minutes)",
+      "How you felt at each BP range"
+    ],
+    "ranges": {
+      "note": "Set manually in the app's BP settings. A reading is placed in a range by its top or bottom number, whichever is more extreme.",
+      "low": {
+        "label": "Low",
+        "systolicBelow": 90,
+        "diastolicBelow": 60,
+        "color": "#7A9CB8"
+      },
+      "average": {
+        "label": "Average",
+        "systolic": "90-119",
+        "diastolic": "60-79",
+        "color": "#8FA876"
+      },
+      "high": {
+        "label": "High",
+        "systolicAtOrAbove": 120,
+        "diastolicAtOrAbove": 80,
+        "color": "#A8432A"
+      }
+    },
+    "feelingQuestion": {
+      "question": "How are you feeling?",
+      "options": [
+        {
+          "label": "Good",
+          "description": "Alert and energetic",
+          "emoji": "\ud83d\ude0a"
+        },
+        {
+          "label": "Okay",
+          "description": "Sluggish, tired",
+          "emoji": "\ud83d\ude10"
+        },
+        {
+          "label": "Bad",
+          "description": "Dizzy, numbness",
+          "emoji": "\ud83d\ude35\u200d\ud83d\udcab"
+        }
+      ]
+    }
+  },
+  "weight": {
+    "fields": [
+      "date",
+      "weight (lbs)",
+      "notes"
+    ],
+    "usedFor": [
+      "daily water goal",
+      "mastery targets that depend on bodyweight (e.g., 20 lbs above bodyweight, 3/4 of bodyweight)"
+    ]
+  },
+  "water": {
+    "goalFormula": "last recorded weight (lbs) / 2 = daily goal in oz",
+    "workoutBonus": {
+      "enabled": true,
+      "ozPer30Min": 12,
+      "note": "Added on days a workout is logged. Can be turned off in settings."
+    },
+    "quickAddOz": [
+      {
+        "label": "Cup",
+        "oz": 8
+      },
+      {
+        "label": "Glass",
+        "oz": 12
+      },
+      {
+        "label": "Bottle",
+        "oz": 16
+      },
+      {
+        "label": "Large bottle",
+        "oz": 24
+      }
+    ],
+    "otherAmount": "Type in any amount (oz)",
+    "undo": true
+  },
+  "sodium": "Not tracked (too tedious; user cooks most meals)"
+}

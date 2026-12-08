@@ -1,0 +1,1080 @@
+{
+  "note": "Starting exercise list from Fitness Tracker.numbers. Dates cleared (clean slate). Everything here can be edited in the app later.",
+  "exercises": [
+    {
+      "day": "Push",
+      "muscleGroup": "Triceps",
+      "name": "Tricep Press (Machine)",
+      "stepLabel": "Pounds",
+      "steps": [
+        "70lbs",
+        "75lbs",
+        "80lbs",
+        "85lbs",
+        "90lbs",
+        "95lbs",
+        "100lbs",
+        "105lbs",
+        "110lbs",
+        "115lbs",
+        "120lbs",
+        "125lbs",
+        "130lbs",
+        "135lbs",
+        "140lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "20 lbs above bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "image": "images/muscles/triceps.svg"
+    },
+    {
+      "day": "Push",
+      "muscleGroup": "Triceps",
+      "name": "Dips (With knee bar)",
+      "stepLabel": "Pounds helping",
+      "steps": [
+        "60lbs",
+        "50lbs",
+        "40lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "Lowest assist level",
+        "retentionCheck": "4 weeks after mastery for the entire program",
+        "afterMastery": "Move on to Dips (Bodyweight)"
+      },
+      "image": "images/muscles/triceps.svg"
+    },
+    {
+      "day": "Push",
+      "muscleGroup": "Triceps",
+      "name": "Dips (Bodyweight)",
+      "stepLabel": "Reps",
+      "steps": [
+        "1 rep",
+        "2 reps",
+        "3 reps",
+        "4 reps",
+        "5 reps",
+        "6 reps",
+        "7 reps",
+        "8 reps",
+        "9 reps",
+        "10 reps"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": "Specified in step",
+        "programMastery": "3 sets of 10",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "image": "images/muscles/triceps.svg"
+    },
+    {
+      "day": "Push",
+      "muscleGroup": "Pecs",
+      "name": "Butterfly (Free weights)",
+      "stepLabel": "Pounds per hand",
+      "steps": [
+        "5lbs",
+        "7.5lbs",
+        "10lbs",
+        "12.5lbs",
+        "15lbs",
+        "17.5lbs",
+        "20lbs",
+        "22.5lbs",
+        "25lbs",
+        "27.5lbs",
+        "30lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "Half of bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "cleanupNote": "Was 5, 10, 12.5, 15, 17\u2026 \u2014 made every step +2.5 lbs (adds 7.5)",
+      "image": "images/muscles/pecs.svg"
+    },
+    {
+      "day": "Push",
+      "muscleGroup": "Pecs",
+      "name": "Pushups (Bodyweight)",
+      "stepLabel": "Reps",
+      "steps": [
+        "1 rep",
+        "3 reps",
+        "5 reps",
+        "7 reps",
+        "9 reps",
+        "11 reps",
+        "13 reps",
+        "15 reps",
+        "17 reps",
+        "19 reps",
+        "21 reps",
+        "23 reps",
+        "25 reps",
+        "27 reps",
+        "29 reps",
+        "31 reps",
+        "33 reps",
+        "35 reps",
+        "37 reps",
+        "39 reps",
+        "41 reps",
+        "43 reps",
+        "45 reps",
+        "47 reps",
+        "49 reps",
+        "50 reps"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": "Specified in step",
+        "programMastery": "3 sets of 50 (150 reps total)",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "cleanupNote": "Started +2 (1, 3, 5, 7) then switched. Kept +2 (1 \u2192 49), then added 50 as the final goal",
+      "image": "images/muscles/pecs.svg"
+    },
+    {
+      "day": "Push",
+      "muscleGroup": "Shoulders",
+      "name": "Shoulder Press (Free weights)",
+      "stepLabel": "Pounds per hand",
+      "steps": [
+        "10lbs",
+        "12.5lbs",
+        "15lbs",
+        "17.5lbs",
+        "20lbs",
+        "22.5lbs",
+        "25lbs",
+        "27.5lbs",
+        "30lbs",
+        "32.5lbs",
+        "35lbs",
+        "37.5lbs",
+        "40lbs",
+        "42.5lbs",
+        "45lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "3/4 of bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "cleanupNote": "Was +2.5 up to 30 then +5 \u2014 kept +2.5 up to 45",
+      "image": "images/muscles/shoulders.svg"
+    },
+    {
+      "day": "Push",
+      "muscleGroup": "Shoulders",
+      "name": "Shoulder Press (Machine)",
+      "stepLabel": "Pounds",
+      "steps": [
+        "20lbs",
+        "30lbs",
+        "40lbs",
+        "50lbs",
+        "60lbs",
+        "70lbs",
+        "80lbs",
+        "90lbs",
+        "100lbs",
+        "110lbs",
+        "120lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "3/4 of bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "image": "images/muscles/shoulders.svg"
+    },
+    {
+      "day": "Push",
+      "muscleGroup": "Pecs",
+      "name": "Butterfly (Machine)",
+      "stepLabel": "Pounds per hand",
+      "steps": [
+        "5lbs",
+        "7.5lbs",
+        "10lbs",
+        "12.5lbs",
+        "15lbs",
+        "17.5lbs",
+        "20lbs",
+        "22.5lbs",
+        "25lbs",
+        "27.5lbs",
+        "30lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "Half of bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "cleanupNote": "Same fix as free-weight butterfly",
+      "image": "images/muscles/pecs.svg"
+    },
+    {
+      "day": "Push",
+      "muscleGroup": "Pecs",
+      "name": "Bench Press (Smith)",
+      "stepLabel": "25 lbs + ___",
+      "steps": [
+        "10lbs",
+        "20lbs",
+        "30lbs",
+        "40lbs",
+        "50lbs",
+        "60lbs",
+        "70lbs",
+        "80lbs",
+        "90lbs",
+        "100lbs",
+        "110lbs",
+        "120lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "3/4 of bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "cleanupNote": "Was 10, 20, 30, 45, 50\u2026 \u2014 45 became 40 to keep +10",
+      "image": "images/muscles/pecs.svg"
+    },
+    {
+      "day": "Push",
+      "muscleGroup": "Pecs",
+      "name": "Incline Dumbbell Press (Free weights)",
+      "stepLabel": "Pounds per hand",
+      "steps": [
+        "10lbs",
+        "12.5lbs",
+        "15lbs",
+        "17.5lbs",
+        "20lbs",
+        "22.5lbs",
+        "25lbs",
+        "27.5lbs",
+        "30lbs",
+        "32.5lbs",
+        "35lbs",
+        "37.5lbs",
+        "40lbs",
+        "42.5lbs",
+        "45lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "3/4 of bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "cleanupNote": "Was +2.5 up to 30 then +5 \u2014 kept +2.5 up to 45",
+      "image": "images/muscles/pecs.svg"
+    },
+    {
+      "day": "Pull",
+      "muscleGroup": "Lats",
+      "name": "Pull Downs (Machine)",
+      "stepLabel": "Pounds",
+      "steps": [
+        "40lbs",
+        "45lbs",
+        "50lbs",
+        "55lbs",
+        "60lbs",
+        "65lbs",
+        "70lbs",
+        "75lbs",
+        "80lbs",
+        "85lbs",
+        "90lbs",
+        "95lbs",
+        "100lbs",
+        "105lbs",
+        "110lbs",
+        "115lbs",
+        "120lbs",
+        "125lbs",
+        "130lbs",
+        "135lbs",
+        "140lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "20 lbs above bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "image": "images/muscles/lats.svg"
+    },
+    {
+      "day": "Pull",
+      "muscleGroup": "Lats",
+      "name": "Wide Grip Pull Ups (With knee bar)",
+      "stepLabel": "Kg helping",
+      "steps": [
+        "60kg",
+        "50kg",
+        "40kg Decline",
+        "40kg",
+        "30kg Decline",
+        "30kg"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 5,
+        "programMastery": "Lowest assist level",
+        "retentionCheck": "4 weeks after mastery for the entire program",
+        "afterMastery": "Move on to Wide Grip Pull Ups (Bodyweight)"
+      },
+      "image": "images/muscles/lats.svg"
+    },
+    {
+      "day": "Pull",
+      "muscleGroup": "Lats",
+      "name": "Wide Grip Pull Ups (Bodyweight)",
+      "stepLabel": "Reps",
+      "steps": [
+        "1 rep",
+        "2 reps",
+        "3 reps",
+        "4 reps",
+        "5 reps",
+        "6 reps",
+        "7 reps",
+        "8 reps",
+        "9 reps",
+        "10 reps"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": "Specified in step",
+        "programMastery": "3 sets of 10",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "image": "images/muscles/lats.svg"
+    },
+    {
+      "day": "Pull",
+      "muscleGroup": "Upper and Middle Back",
+      "name": "Rows (Machine)",
+      "stepLabel": "Pounds",
+      "steps": [
+        "40lbs",
+        "44lbs",
+        "49lbs",
+        "55lbs",
+        "60lbs",
+        "66lbs",
+        "71lbs",
+        "77lbs",
+        "82lbs",
+        "87lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "20 lbs above bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "cleanupNote": "Removed a blank row. Kept the machine's own weight stack (it goes up ~5.5 lbs each plate)",
+      "image": "images/muscles/upper-middle-back.svg"
+    },
+    {
+      "day": "Pull",
+      "muscleGroup": "Upper and Middle Back",
+      "name": "Face Pull",
+      "stepLabel": "Pounds",
+      "steps": [
+        "10lbs",
+        "12.5lbs",
+        "15lbs",
+        "17.5lbs",
+        "20lbs",
+        "22.5lbs",
+        "25lbs",
+        "27.5lbs",
+        "30lbs",
+        "32.5lbs",
+        "35lbs",
+        "37.5lbs",
+        "40lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "1/4 of bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "cleanupNote": "Was +2.5 up to 30 then +5 \u2014 kept +2.5 up to 40",
+      "image": "images/muscles/upper-middle-back.svg"
+    },
+    {
+      "day": "Pull",
+      "muscleGroup": "Upper and Middle Back",
+      "name": "Reverse Butterfly (Dumbbells)",
+      "stepLabel": "Pounds per hand",
+      "steps": [
+        "10lbs",
+        "12.5lbs",
+        "15lbs",
+        "17.5lbs",
+        "20lbs",
+        "22.5lbs",
+        "25lbs",
+        "27.5lbs",
+        "30lbs",
+        "32.5lbs",
+        "35lbs",
+        "37.5lbs",
+        "40lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "1/4 of bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "cleanupNote": "Was +2.5 up to 30 then +5 \u2014 kept +2.5 up to 40",
+      "image": "images/muscles/upper-middle-back.svg"
+    },
+    {
+      "day": "Pull",
+      "muscleGroup": "Upper and Middle Back",
+      "name": "Lateral Raises (Dumbbells)",
+      "stepLabel": "Pounds per hand",
+      "steps": [
+        "5lbs",
+        "7.5lbs",
+        "10lbs",
+        "12.5lbs",
+        "15lbs",
+        "17.5lbs",
+        "20lbs",
+        "22.5lbs",
+        "25lbs",
+        "27.5lbs",
+        "30lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "Half of bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "cleanupNote": "Was 5, 8, 10, 12\u2026 \u2014 made every step +2.5",
+      "image": "images/muscles/upper-middle-back.svg"
+    },
+    {
+      "day": "Pull",
+      "muscleGroup": "Triceps",
+      "name": "Tricep Extension (Dumbbell)",
+      "stepLabel": "Pounds (1 dumbbell)",
+      "steps": [
+        "20lbs",
+        "22.5lbs",
+        "25lbs",
+        "27.5lbs",
+        "30lbs",
+        "32.5lbs",
+        "35lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "1/4 of bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "image": "images/muscles/triceps.svg"
+    },
+    {
+      "day": "Pull",
+      "muscleGroup": "Biceps",
+      "name": "Bicep Curl (Bar)",
+      "stepLabel": "Pounds per hand",
+      "steps": [
+        "20lbs",
+        "22.5lbs",
+        "25lbs",
+        "27.5lbs",
+        "30lbs",
+        "32.5lbs",
+        "35lbs",
+        "37.5lbs",
+        "40lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "1/4 of bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "cleanupNote": "Was +2.5 up to 30 then +5 \u2014 kept +2.5 up to 40",
+      "image": "images/muscles/biceps.svg"
+    },
+    {
+      "day": "Pull",
+      "muscleGroup": "Lower Back",
+      "name": "Deadlifts (Free weights)",
+      "stepLabel": "Pounds incl. 40 lb bar",
+      "steps": [
+        "60lbs",
+        "65lbs",
+        "70lbs",
+        "75lbs",
+        "80lbs",
+        "85lbs",
+        "90lbs",
+        "95lbs",
+        "100lbs",
+        "105lbs",
+        "110lbs",
+        "115lbs",
+        "120lbs",
+        "125lbs",
+        "130lbs",
+        "135lbs",
+        "140lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "20 lbs above bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "image": "images/muscles/lower-back.svg"
+    },
+    {
+      "day": "Legs",
+      "muscleGroup": "Inner Thighs",
+      "name": "Hip Adductors (Machine)",
+      "stepLabel": "Pounds",
+      "steps": [
+        "30lbs",
+        "35lbs",
+        "40lbs",
+        "45lbs",
+        "50lbs",
+        "55lbs",
+        "60lbs",
+        "65lbs",
+        "70lbs",
+        "75lbs",
+        "80lbs",
+        "85lbs",
+        "90lbs",
+        "95lbs",
+        "100lbs",
+        "105lbs",
+        "110lbs",
+        "115lbs",
+        "120lbs",
+        "125lbs",
+        "130lbs",
+        "135lbs",
+        "140lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "20 lbs above bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "cleanupNote": "Was 30, 35, 40, then jumped to 65 \u2014 filled in 45\u201360 to keep +5",
+      "image": "images/muscles/inner-thighs.svg"
+    },
+    {
+      "day": "Legs",
+      "muscleGroup": "Outer Thighs",
+      "name": "Hip Abductors (Machine)",
+      "stepLabel": "Pounds",
+      "steps": [
+        "70lbs",
+        "75lbs",
+        "80lbs",
+        "85lbs",
+        "90lbs",
+        "95lbs",
+        "100lbs",
+        "105lbs",
+        "110lbs",
+        "115lbs",
+        "120lbs",
+        "125lbs",
+        "130lbs",
+        "135lbs",
+        "140lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "20 lbs above bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "image": "images/muscles/outer-thighs.svg"
+    },
+    {
+      "day": "Legs",
+      "muscleGroup": "Glutes",
+      "name": "Barbell Squats (Free weights)",
+      "stepLabel": "Pounds incl. 40 lb bar",
+      "steps": [
+        "Bar only (40lbs)",
+        "45lbs",
+        "50lbs",
+        "55lbs",
+        "60lbs",
+        "65lbs",
+        "70lbs",
+        "75lbs",
+        "80lbs",
+        "85lbs",
+        "90lbs",
+        "95lbs",
+        "100lbs",
+        "105lbs",
+        "110lbs",
+        "115lbs",
+        "120lbs",
+        "125lbs",
+        "130lbs",
+        "135lbs",
+        "140lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "20 lbs above bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "image": "images/muscles/glutes.svg"
+    },
+    {
+      "day": "Legs",
+      "muscleGroup": "Calves",
+      "name": "Calf Press (Machine, Sitting)",
+      "stepLabel": "Pounds",
+      "steps": [
+        "80lbs",
+        "85lbs",
+        "90lbs",
+        "95lbs",
+        "100lbs",
+        "105lbs",
+        "110lbs",
+        "115lbs",
+        "120lbs",
+        "125lbs",
+        "130lbs",
+        "135lbs",
+        "140lbs",
+        "145lbs",
+        "150lbs",
+        "155lbs",
+        "160lbs",
+        "165lbs",
+        "170lbs",
+        "175lbs",
+        "180lbs",
+        "185lbs",
+        "190lbs",
+        "195lbs",
+        "200lbs",
+        "205lbs",
+        "210lbs",
+        "215lbs",
+        "220lbs",
+        "225lbs",
+        "230lbs",
+        "235lbs",
+        "240lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 20,
+        "programMastery": "2x bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "cleanupNote": "Was +5 up to 150 then +10 \u2014 kept +5 up to 240",
+      "image": "images/muscles/calves.svg"
+    },
+    {
+      "day": "Legs",
+      "muscleGroup": "Back of Legs",
+      "name": "Leg Curls (Machine)",
+      "stepLabel": "Pounds",
+      "steps": [
+        "40lbs",
+        "45lbs",
+        "50lbs",
+        "55lbs",
+        "60lbs",
+        "65lbs",
+        "70lbs",
+        "75lbs",
+        "80lbs",
+        "85lbs",
+        "90lbs",
+        "95lbs",
+        "100lbs",
+        "105lbs",
+        "110lbs",
+        "115lbs",
+        "120lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "Bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "image": "images/muscles/back-of-legs.svg"
+    },
+    {
+      "day": "Legs",
+      "muscleGroup": "Back of Legs",
+      "name": "Back Leg Extensions",
+      "stepLabel": "Pounds",
+      "steps": [
+        "40lbs",
+        "50lbs",
+        "60lbs",
+        "70lbs",
+        "80lbs",
+        "90lbs",
+        "100lbs",
+        "110lbs",
+        "120lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "Bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "image": "images/muscles/back-of-legs.svg"
+    },
+    {
+      "day": "Legs",
+      "muscleGroup": "Hamstrings",
+      "name": "Leg Extensions",
+      "stepLabel": "Pounds",
+      "steps": [
+        "40lbs",
+        "50lbs",
+        "60lbs",
+        "70lbs",
+        "80lbs",
+        "90lbs",
+        "100lbs",
+        "110lbs",
+        "120lbs"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "Bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "image": "images/muscles/hamstrings.svg"
+    },
+    {
+      "day": "Core",
+      "muscleGroup": "Core",
+      "name": "Plank (Elbows Down)",
+      "stepLabel": "Time",
+      "steps": [
+        "1:00",
+        "1:15",
+        "1:30",
+        "1:45",
+        "2:00",
+        "2:15",
+        "2:30",
+        "2:45",
+        "3:00",
+        "3:15",
+        "3:30",
+        "3:45",
+        "4:00",
+        "4:15",
+        "4:30",
+        "4:45",
+        "5:00"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": "Hold for time in step",
+        "programMastery": "3 holds of 5:00",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "cleanupNote": "3:45 was missing \u2014 added it to keep +15 sec",
+      "image": "images/muscles/core.svg"
+    },
+    {
+      "day": "Core",
+      "muscleGroup": "Core",
+      "name": "Leg Raises (on mat)",
+      "stepLabel": "Reps",
+      "steps": [
+        "7 reps",
+        "10 reps",
+        "12 reps",
+        "15 reps",
+        "17 reps",
+        "20 reps",
+        "22 reps",
+        "25 reps",
+        "27 reps",
+        "30 reps",
+        "32 reps",
+        "35 reps",
+        "37 reps",
+        "40 reps",
+        "42 reps",
+        "45 reps",
+        "47 reps",
+        "50 reps"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": "Specified in step",
+        "programMastery": "150 reps total",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "cleanupNote": "Was +3/+2 up to 20 then +5 \u2014 kept the +3/+2 pattern up to 50",
+      "image": "images/muscles/core.svg"
+    },
+    {
+      "day": "Core",
+      "muscleGroup": "Core",
+      "name": "Crunch Machine",
+      "stepLabel": "Weight, reps",
+      "steps": [
+        "0lbs, 10 reps",
+        "0lbs, 12 reps",
+        "0lbs, 15 reps",
+        "0lbs, 17 reps",
+        "0lbs, 20 reps",
+        "5lbs, 5 reps",
+        "5lbs, 7 reps",
+        "5lbs, 10 reps",
+        "5lbs, 12 reps",
+        "5lbs, 15 reps",
+        "5lbs, 17 reps",
+        "5lbs, 20 reps",
+        "10lbs, 5 reps",
+        "10lbs, 7 reps",
+        "10lbs, 10 reps",
+        "10lbs, 12 reps",
+        "10lbs, 15 reps",
+        "10lbs, 17 reps",
+        "10lbs, 20 reps"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": 10,
+        "programMastery": "3/4 of bodyweight",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "image": "images/muscles/core.svg"
+    },
+    {
+      "day": "Core",
+      "muscleGroup": "Core",
+      "name": "Crunches (on mat)",
+      "stepLabel": "Reps",
+      "steps": [
+        "15 reps",
+        "17 reps",
+        "20 reps",
+        "22 reps",
+        "25 reps",
+        "27 reps",
+        "30 reps",
+        "32 reps",
+        "35 reps",
+        "37 reps",
+        "40 reps",
+        "42 reps",
+        "45 reps",
+        "47 reps",
+        "50 reps"
+      ],
+      "criteria": {
+        "sets": 3,
+        "repsPerSet": "Specified in step",
+        "programMastery": "150 reps total",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "cleanupNote": "Was +2/+3 then +5 \u2014 kept +2/+3 up to 50",
+      "image": "images/muscles/core.svg"
+    },
+    {
+      "day": "Endurance",
+      "muscleGroup": "Cardio",
+      "name": "Elliptical (resistance 8)",
+      "stepLabel": "Time, distance",
+      "steps": [
+        "10 mins, 0.5 miles",
+        "10 mins, 0.6 miles",
+        "12 mins, 0.7 miles",
+        "12 mins, 0.8 miles",
+        "14 mins, 0.9 miles",
+        "14 mins, 1.0 mile",
+        "16 mins, 1.1 miles",
+        "16 mins, 1.2 miles",
+        "18 mins, 1.3 miles",
+        "18 mins, 1.4 miles",
+        "20 mins, 1.5 miles",
+        "20 mins, 1.6 miles",
+        "22 mins, 1.7 miles",
+        "22 mins, 1.8 miles",
+        "24 mins, 1.9 miles",
+        "24 mins, 2.0 miles",
+        "26 mins, 2.1 miles",
+        "26 mins, 2.2 miles",
+        "28 mins, 2.3 miles",
+        "28 mins, 2.4 miles",
+        "30 mins, 2.5 miles"
+      ],
+      "criteria": {
+        "sets": null,
+        "repsPerSet": null,
+        "programMastery": "30 mins, 2.5 miles",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "image": "images/muscles/cardio.svg"
+    },
+    {
+      "day": "Endurance",
+      "muscleGroup": "Cardio",
+      "name": "Bike (average 12 rpm)",
+      "stepLabel": "Time, resistance",
+      "steps": [
+        "6 mins, 8 resistance",
+        "6 mins, 10 resistance",
+        "6 mins, 12 resistance",
+        "6 mins, 14 resistance",
+        "8 mins, 8 resistance",
+        "8 mins, 10 resistance",
+        "8 mins, 12 resistance",
+        "8 mins, 14 resistance",
+        "10 mins, 8 resistance",
+        "10 mins, 10 resistance",
+        "10 mins, 12 resistance",
+        "10 mins, 14 resistance",
+        "12 mins, 8 resistance",
+        "12 mins, 10 resistance",
+        "12 mins, 12 resistance",
+        "12 mins, 14 resistance",
+        "14 mins, 8 resistance",
+        "14 mins, 10 resistance",
+        "14 mins, 12 resistance",
+        "14 mins, 14 resistance",
+        "16 mins, 8 resistance",
+        "16 mins, 10 resistance",
+        "16 mins, 12 resistance",
+        "16 mins, 14 resistance"
+      ],
+      "criteria": {
+        "sets": null,
+        "repsPerSet": null,
+        "programMastery": "16 mins at 14 resistance",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "image": "images/muscles/cardio.svg"
+    },
+    {
+      "day": "Endurance",
+      "muscleGroup": "Cardio",
+      "name": "Stairs (average 12 rpm)",
+      "stepLabel": "Time, resistance",
+      "steps": [
+        "6 mins, 8 resistance",
+        "6 mins, 10 resistance",
+        "6 mins, 12 resistance",
+        "6 mins, 14 resistance",
+        "8 mins, 8 resistance",
+        "8 mins, 10 resistance",
+        "8 mins, 12 resistance",
+        "8 mins, 14 resistance",
+        "10 mins, 8 resistance",
+        "10 mins, 10 resistance",
+        "10 mins, 12 resistance",
+        "10 mins, 14 resistance",
+        "12 mins, 8 resistance",
+        "12 mins, 10 resistance",
+        "12 mins, 12 resistance",
+        "12 mins, 14 resistance",
+        "14 mins, 8 resistance",
+        "14 mins, 10 resistance",
+        "14 mins, 12 resistance",
+        "14 mins, 14 resistance",
+        "16 mins, 8 resistance",
+        "16 mins, 10 resistance",
+        "16 mins, 12 resistance",
+        "16 mins, 14 resistance"
+      ],
+      "criteria": {
+        "sets": null,
+        "repsPerSet": null,
+        "programMastery": "16 mins at 14 resistance",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "image": "images/muscles/cardio.svg"
+    },
+    {
+      "day": "Endurance",
+      "muscleGroup": "Cardio",
+      "name": "Treadmill (build endurance)",
+      "stepLabel": "Time, distance",
+      "steps": [
+        "10 mins, 0.5 miles",
+        "10 mins, 0.6 miles",
+        "12 mins, 0.7 miles",
+        "12 mins, 0.8 miles",
+        "14 mins, 0.9 miles",
+        "14 mins, 1.0 mile",
+        "16 mins, 1.1 miles",
+        "16 mins, 1.2 miles",
+        "18 mins, 1.3 miles",
+        "18 mins, 1.4 miles",
+        "20 mins, 1.5 miles",
+        "20 mins, 1.6 miles",
+        "22 mins, 1.7 miles",
+        "22 mins, 1.8 miles",
+        "24 mins, 1.9 miles",
+        "24 mins, 2.0 miles",
+        "26 mins, 2.1 miles",
+        "26 mins, 2.2 miles",
+        "28 mins, 2.3 miles",
+        "28 mins, 2.4 miles",
+        "30 mins, 2.5 miles"
+      ],
+      "criteria": {
+        "sets": null,
+        "repsPerSet": null,
+        "programMastery": "30 mins, 2.5 miles",
+        "retentionCheck": "4 weeks after mastery for the entire program"
+      },
+      "image": "images/muscles/cardio.svg"
+    }
+  ]
+}

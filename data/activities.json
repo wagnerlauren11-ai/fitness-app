@@ -1,0 +1,9 @@
+{
+  "note": "Simple log activities (no baseline/introduced/mastered). Fields can be edited in the app later.",
+  "activities": [
+    { "name": "Walking", "fields": ["date", "minutes", "distance (miles)", "steps (optional)", "notes"] },
+    { "name": "Yoga", "fields": ["date", "minutes", "style", "notes"] },
+    { "name": "Fitness Class", "fields": ["date", "class name", "minutes", "effort (1-10)", "notes"] },
+    { "name": "Calisthenics", "fields": ["date", "exercise", "sets", "reps", "notes"] }
+  ]
+}

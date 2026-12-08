@@ -1,0 +1,88 @@
+# Fitness & Health App — Checklist
+
+Say **"what's next"** at any time to get the next step (or 3 options to pick from).
+
+## Progress
+**Overall: 17 / 37 steps (46%)**
+`█████████░░░░░░░░░░░` 46%
+
+| Group | Done |
+|---|---|
+| 1. Plan & Design | ✅ 11 / 11 |
+| 2. GitHub Setup | 2 / 5 |
+| 3. Build the Basics | ✅ 4 / 4 |
+| 4. Build the Trackers | 0 / 11 |
+| 5. Your Data | 0 / 3 |
+| 6. On Your Phone | 0 / 3 |
+
+**Current step:** 2.3 Create the app's repository
+
+---
+
+## 1. Plan & Design
+✅ All planning done!
+
+## 2. GitHub Setup
+- [ ] 2.3 Create the app's repository (its home on GitHub)
+- [ ] 2.4 Upload ("push") the project for the first time
+- [ ] 2.5 Turn on GitHub Pages so the app has a web address
+
+## 3. Build the Basics
+✅ All basics done!
+
+## 4. Build the Trackers
+- [ ] 4.1 Water tracker
+- [ ] 4.2 Blood pressure tracker: color-coded Low / Average / High (ranges you set yourself), plus a "How are you feeling?" question (Good / Okay / Bad)
+- [ ] 4.3 Weight tracker (Health tab); latest weight sets the water goal and bodyweight mastery targets
+- [ ] 4.4 Push / Pull / Legs tracker with baseline, introduced, mastered
+- [ ] 4.5 Mastery criteria shown at the bottom of each exercise, and editable on your phone
+- [ ] 4.6 Muscle group picture shown at the top of each day
+- [ ] 4.7 Core tracker (plank, leg raises, crunches)
+- [ ] 4.8 Endurance tracker (elliptical, bike, stairs, treadmill, walking)
+- [ ] 4.9 Yoga, fitness classes (Class Log), and calisthenics tracker
+- [ ] 4.10 Progress view (history and graphs)
+- [ ] 4.11 Blood pressure trends: when BP is low by time of day, how water and exercise affect it, and how you felt at each range
+
+## 5. Your Data
+- [ ] 5.1 Save entries on your phone so nothing is lost when you close the app
+- [ ] 5.2 Backup / export your data
+- [ ] 5.3 Bring in your old data from Numbers (optional)
+
+## 6. On Your Phone
+- [ ] 6.1 Add the app to your iPhone home screen
+- [ ] 6.2 Set up reminders on your iPhone
+- [ ] 6.3 Test a full week of real use and list changes you want
+
+---
+
+## ✅ Completed
+- [x] Project folder created ("Fitness App")
+- [x] Checklist created
+- [x] 1.1 Shared Numbers layout (Lats / Pull Downs example)
+- [x] 1.2 Decided how it's built: web app on your iPhone home screen, hosted free on GitHub Pages
+- [x] 1.3 TA rules confirmed (baseline + = mastered same day; − = introduced); criteria can be different for each exercise
+- [x] 1.4 Imported all exercises from Numbers: Push, Pull, Legs, Core, Endurance (35 total, dates cleared)
+- [x] 1.5 Cleaned up uneven weight steps using the first trend in each chart
+- [x] 1.6 Reviewed flagged exercises: muscle groups set, Butterfly (Machine) → Pecs, knee-bar pull ups in kg, Pushups 3 sets to 50, Plank 3 holds of 5:00, Crunch Machine 3×10
+- [x] 1.7 Other activities set as simple logs: Walking, Yoga, Fitness Class, Calisthenics
+- [x] 1.8 Blood pressure fields set: systolic, diastolic, pulse (bpm), time of day, arm, notes
+- [x] 1.11 Color scheme picked: #8 Terracotta
+- [x] 1.9 Water: goal = last weight ÷ 2 (+12 oz per 30 min workout); buttons +8 cup, +12 glass, +16 bottle, +24 large bottle, plus Other (type any amount)
+- [x] 1.10 Muscle group pictures: 15 Terracotta body diagrams drawn (images/muscles)
+- [x] 2.1 GitHub account ready (username: wagnerlauren11-ai)
+- [x] 2.2 GitHub Desktop installed and signed in
+- [x] 3.1 Homepage: Water, Health, Exercise
+- [x] 3.2 Exercise page: Push, Pull, Legs, Core, Endurance, Walking, Yoga, Fitness class, Calisthenics
+- [x] 3.3 Back buttons and page switching
+- [x] 3.4 Terracotta colors applied (Pull emoji changed to 🤜)
+
+---
+
+## 📝 Notes from your Numbers layout
+- Each page = one **muscle group** (picture at top) + one **exercise** (e.g., Lats → Pull Downs (Machine))
+- Rows = weight steps in 5 lb jumps (40 → 140 lbs)
+- Columns = **Baseline** (date + / −), **Introduced** (date), **Mastered** (date)
+- Last row = **RC** (retention check)
+- Criteria are different for each exercise (full list in EXERCISES.md) and must be editable in the app
+- Uneven steps rule: follow the first trend at the top of the chart and drop the part that changes
+- Start with a clean slate (no old dates)
