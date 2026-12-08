@@ -3,19 +3,19 @@
 Say **"what's next"** at any time to get the next step (or 3 options to pick from).
 
 ## Progress
-**Overall: 32 / 39 steps (82%)**
-`████████████████░░░░` 82%
+**Overall: 33 / 39 steps (85%)**
+`█████████████████░░░` 85%
 
 | Group | Done |
 |---|---|
 | 1. Plan & Design | ✅ 11 / 11 |
 | 2. GitHub Setup | ✅ 5 / 5 |
 | 3. Build the Basics | ✅ 4 / 4 |
-| 4. Build the Trackers | 9 / 12 |
+| 4. Build the Trackers | 10 / 12 |
 | 5. Your Data | 1 / 3 |
 | 6. On Your Phone | 2 / 4 |
 
-**Current step:** 4.9 Walking, yoga, fitness class and calisthenics logs
+**Current step:** 4.10 Progress view (history and graphs)
 
 ---
 
@@ -29,7 +29,6 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 ✅ All basics done!
 
 ## 4. Build the Trackers
-- [ ] 4.9 Walking, yoga, fitness classes (Class Log), and calisthenics logs
 - [ ] 4.10 Progress view (history and graphs)
 - [ ] 4.11 Blood pressure trends: when BP is low by time of day, how water and exercise affect it, and how you felt at each range
 
@@ -78,6 +77,7 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - [x] 4.6 Muscle group picture at the top of each exercise and beside each muscle group on the day page
 - [x] 4.7 Core tracker (same step-by-step chart)
 - [x] 4.8 Endurance tracker for elliptical, bike, stairs and treadmill (walking moves to 4.9); plus "Program mastered" and retention check (RC) due dates, and workout minutes that add to your water goal
+- [x] 4.9 Walking, Yoga, Fitness class and Calisthenics logs: 7-day summary, quick-pick of past class names / styles / exercises, effort 1–10, history; minutes add to your water goal
 
 ---
 

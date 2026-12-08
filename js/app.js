@@ -1,7 +1,7 @@
 // Fitness & Health — main app
 // Pages are switched with the part of the address after "#", e.g. index.html#/exercise
 
-const APP_VERSION = "2026.12.07-6"; // shown at the bottom of the homepage
+const APP_VERSION = "2026.12.07-7"; // shown at the bottom of the homepage
 const app = document.getElementById("app");
 let exercises = [];
 
@@ -108,6 +108,7 @@ function render(keepScroll = false) {
     const [, , typeId, exPart] = path.split("/");
     const t = EXERCISE_TYPES.find(x => x.id === typeId);
     if (t && DAY_IDS[typeId]) html = exPart ? exercisePageFor(typeId, exPart) : dayPage(typeId);
+    else if (t && LOG_TYPES[typeId]) html = logPage(typeId);
     else html = t ? comingSoon(`${t.icon} ${t.label}`, "/exercise", "Exercise", "This tracker gets built in checklist group 4")
              : homePage();
   } else html = homePage();
