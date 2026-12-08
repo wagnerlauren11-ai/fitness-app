@@ -1,7 +1,7 @@
 // Fitness & Health — main app
 // Pages are switched with the part of the address after "#", e.g. index.html#/exercise
 
-const APP_VERSION = "2026.12.07-2"; // shown at the bottom of the homepage
+const APP_VERSION = "2026.12.07-3"; // shown at the bottom of the homepage
 const app = document.getElementById("app");
 let exercises = [];
 
@@ -53,7 +53,7 @@ function homePage() {
       </button>
       <button class="tile health" onclick="go('/health')">
         <span class="icon">❤️</span>
-        <span><span class="label">Health</span><span class="sub">Blood pressure and weight</span></span>
+        <span><span class="label">Health</span><span class="sub">Blood pressure, weight, and steps</span></span>
         <span class="chev">›</span>
       </button>
       <button class="tile exercise" onclick="go('/exercise')">
@@ -102,6 +102,7 @@ function render(keepScroll = false) {
   else if (path === "/water") html = waterPage();
   else if (path === "/health") html = healthPage();
   else if (path === "/health/weight") html = weightPage();
+  else if (path === "/health/steps") html = stepsPage();
   else if (path === "/health/bp") html = comingSoon("🩺 Blood pressure", "/health", "Health", "Checklist step 4.2");
   else if (path.startsWith("/exercise/")) {
     const t = EXERCISE_TYPES.find(x => x.id === path.split("/")[2]);

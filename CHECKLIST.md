@@ -3,15 +3,15 @@
 Say **"what's next"** at any time to get the next step (or 3 options to pick from).
 
 ## Progress
-**Overall: 25 / 38 steps (66%)**
-`█████████████░░░░░░░` 66%
+**Overall: 26 / 39 steps (67%)**
+`█████████████░░░░░░░` 67%
 
 | Group | Done |
 |---|---|
 | 1. Plan & Design | ✅ 11 / 11 |
 | 2. GitHub Setup | ✅ 5 / 5 |
 | 3. Build the Basics | ✅ 4 / 4 |
-| 4. Build the Trackers | 2 / 11 |
+| 4. Build the Trackers | 3 / 12 |
 | 5. Your Data | 1 / 3 |
 | 6. On Your Phone | 2 / 4 |
 
@@ -73,6 +73,7 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - [x] 4.1 Water tracker: goal ring (weight ÷ 2 + workout bonus), +8/+12/+16/+24 and Other, undo, today's list, this-week bars
 - [x] 5.1 Entries save on your phone (nothing uploaded)
 - [x] 4.3 Weight tracker: log with date and note, latest + change, trend chart, history; sets the water goal
+- [x] 4.3b Step tracker (Health tab): daily total, editable goal, progress bar, 7-day average, week bars, history
 - [x] 3.1 Homepage: Water, Health, Exercise
 - [x] 3.2 Exercise page: Push, Pull, Legs, Core, Endurance, Walking, Yoga, Fitness class, Calisthenics
 - [x] 3.3 Back buttons and page switching

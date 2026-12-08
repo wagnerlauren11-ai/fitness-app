@@ -26,6 +26,11 @@ function healthPage() {
         <span><span class="label">Weight</span><span class="sub">${weightSub}</span></span>
         <span class="chev">›</span>
       </button>
+      <button class="row" onclick="go('/health/steps')">
+        <span class="icon">👟</span>
+        <span><span class="label">Steps</span><span class="sub">${stepsOn(dayKey()) ? `${fmtNum(stepsOn(dayKey()))} today · goal ${fmtNum(stepGoal())}` : `Goal ${fmtNum(stepGoal())} a day`}</span></span>
+        <span class="chev">›</span>
+      </button>
     </div>`;
 }
 

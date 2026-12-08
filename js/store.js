@@ -6,6 +6,7 @@ const STORE_KEY = "lfitness-v1";
 const EMPTY_DATA = {
   water: [],     // { ts: time in ms, oz: number }
   weights: [],   // { ts, lbs }                       (Health tab, step 4.3)
+  steps: [],     // { ts (noon of that day), steps }  (Health tab)
   bp: [],        // { ts, sys, dia, pulse, ... }      (Health tab, step 4.2)
   workouts: [],  // { ts, minutes, type, ... }        (Exercise trackers)
   settings: {

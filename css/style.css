@@ -165,3 +165,10 @@ h2 { font-size: 13px; font-weight: 600; color: var(--text-soft); text-transform:
 .chart-line { fill: none; stroke: var(--exercise); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
 .chart-dot { fill: var(--card); stroke: var(--exercise); stroke-width: 2; }
 .chart-axis { display: flex; justify-content: space-between; font-size: 12px; color: var(--text-soft); margin-top: 6px; }
+
+/* ---------- Steps ---------- */
+.progress { height: 12px; background: #F5E8DF; border-radius: 6px; overflow: hidden; margin: 10px 0 8px; }
+.progress-fill { height: 100%; background: var(--health); border-radius: 6px; transition: width 0.4s ease; }
+.progress-fill.hit { background: var(--exercise); }
+.hint { font-size: 13px; color: var(--text-soft); margin: 0; }
+.form-card .other-add { flex: none; }
