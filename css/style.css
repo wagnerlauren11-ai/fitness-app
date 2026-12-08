@@ -202,3 +202,54 @@ h2 { font-size: 13px; font-weight: 600; color: var(--text-soft); text-transform:
 .range-mid { font-style: italic; grid-column: 2 / -1; }
 .range-btns { display: grid; gap: 8px; }
 .range-btns .undo { margin: 0; justify-self: center; border: none; color: var(--text-soft); font-size: 14px; text-decoration: underline; }
+
+/* ---------- Step-by-step programs (Push / Pull / Legs / Core / Endurance) ---------- */
+.muscle-head { display: flex; align-items: center; gap: 10px; margin: 24px 0 10px; }
+.muscle-head h2 { margin: 0; }
+.muscle-thumb { width: 44px; height: 44px; object-fit: contain; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 2px; }
+.ex-main { flex: 1; min-width: 0; }
+.status { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; margin-right: 4px; }
+.status-new { background: #F2E6DE; color: var(--text-soft); }
+.status-progress { background: #F7E0D2; color: #8A3E1E; }
+.status-done { background: #E8EFE1; color: #3B4D2C; }
+.wk-entry { padding: 8px 4px; }
+
+.ex-head { display: flex; align-items: center; gap: 14px; margin: 6px 0 16px; }
+.ex-img { width: 92px; height: 92px; flex: none; object-fit: contain; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 4px; }
+.ex-group { font-size: 13px; font-weight: 600; color: var(--text-soft); text-transform: uppercase; letter-spacing: 0.6px; }
+.ex-title { margin: 2px 0 0; font-size: 26px; line-height: 1.15; }
+
+.step-now { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.step-label { font-size: 30px; font-weight: 700; }
+.pass-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+.pass-btn { height: 52px; border-radius: 12px; font-size: 17px; font-weight: 700; cursor: pointer; border: 2px solid transparent; }
+.pass-btn.yes { background: var(--exercise); color: #fff; }
+.pass-btn.no { background: var(--bg); color: var(--text); border-color: var(--line); }
+.pass-btn:active { transform: scale(0.97); }
+.date-row { margin-top: 10px; }
+.date-row input { flex: 1; min-width: 0; height: 42px; padding: 0 12px; font-size: 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--text); font-family: inherit; -webkit-appearance: none; }
+.done-card { border-color: #8FA876; background: #F3F7EF; }
+.done-card .stat-big { font-size: 26px; }
+
+.ta-wrap { margin-top: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.ta { width: 100%; border-collapse: collapse; font-size: 13px; table-layout: fixed; }
+.ta th { background: #F5E8DF; color: var(--text-soft); font-weight: 600; font-size: 12px; padding: 8px 4px; text-align: center; }
+.ta th:first-child, .ta td:first-child { width: 26%; }
+.ta td { padding: 7px 4px; border-top: 1px solid var(--line); text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ta .ta-step { font-weight: 600; text-align: left; padding-left: 10px; white-space: normal; line-height: 1.2; }
+.ta tr.done td { color: #3B4D2C; background: #F3F7EF; }
+.ta tr.cur td { background: #FBE9DE; font-weight: 700; }
+.ta tr.cur .ta-step { box-shadow: inset 4px 0 0 var(--exercise); }
+.ta .rc-row td { font-weight: 600; color: var(--text-soft); text-align: right; padding-right: 10px; white-space: normal; }
+
+.crit-text { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; font-size: 15px; line-height: 1.45; }
+.crit-text p { margin: 4px 0; }
+.crit-edit { display: block; margin: 10px 0 2px; }
+.crit-card { gap: 12px; }
+.crit-title { font-weight: 700; font-size: 16px; }
+.crit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.crit-field { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--text-soft); min-width: 0; }
+.form-card .crit-field input { flex: none; width: 100%; }
+.crit-actions { display: flex; justify-content: space-between; }
+.crit-actions .undo { margin: 0; border: none; color: var(--text-soft); font-size: 14px; text-decoration: underline; padding: 4px; }
+.note-input { width: 100%; }

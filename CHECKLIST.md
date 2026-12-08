@@ -3,19 +3,19 @@
 Say **"what's next"** at any time to get the next step (or 3 options to pick from).
 
 ## Progress
-**Overall: 27 / 39 steps (69%)**
-`██████████████░░░░░░` 69%
+**Overall: 32 / 39 steps (82%)**
+`████████████████░░░░` 82%
 
 | Group | Done |
 |---|---|
 | 1. Plan & Design | ✅ 11 / 11 |
 | 2. GitHub Setup | ✅ 5 / 5 |
 | 3. Build the Basics | ✅ 4 / 4 |
-| 4. Build the Trackers | 4 / 12 |
+| 4. Build the Trackers | 9 / 12 |
 | 5. Your Data | 1 / 3 |
 | 6. On Your Phone | 2 / 4 |
 
-**Current step:** 4.4 Push / Pull / Legs tracker
+**Current step:** 4.9 Walking, yoga, fitness class and calisthenics logs
 
 ---
 
@@ -29,12 +29,7 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 ✅ All basics done!
 
 ## 4. Build the Trackers
-- [ ] 4.4 Push / Pull / Legs tracker with baseline, introduced, mastered
-- [ ] 4.5 Mastery criteria shown at the bottom of each exercise, and editable on your phone
-- [ ] 4.6 Muscle group picture shown at the top of each day
-- [ ] 4.7 Core tracker (plank, leg raises, crunches)
-- [ ] 4.8 Endurance tracker (elliptical, bike, stairs, treadmill, walking)
-- [ ] 4.9 Yoga, fitness classes (Class Log), and calisthenics tracker
+- [ ] 4.9 Walking, yoga, fitness classes (Class Log), and calisthenics logs
 - [ ] 4.10 Progress view (history and graphs)
 - [ ] 4.11 Blood pressure trends: when BP is low by time of day, how water and exercise affect it, and how you felt at each range
 
@@ -78,6 +73,11 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - [x] 3.2 Exercise page: Push, Pull, Legs, Core, Endurance, Walking, Yoga, Fitness class, Calisthenics
 - [x] 3.3 Back buttons and page switching
 - [x] 3.4 Terracotta colors applied (Pull emoji changed to 🤜)
+- [x] 4.4 Push / Pull / Legs step-by-step tracker: Baseline, Introduced and Mastered dates in a chart, + / − buttons, pick the date, undo
+- [x] 4.5 Mastery criteria at the bottom of each exercise, editable on your phone (sets, reps, sessions to master, retention check weeks), with reset; bodyweight goals worked out from your latest weight
+- [x] 4.6 Muscle group picture at the top of each exercise and beside each muscle group on the day page
+- [x] 4.7 Core tracker (same step-by-step chart)
+- [x] 4.8 Endurance tracker for elliptical, bike, stairs and treadmill (walking moves to 4.9); plus "Program mastered" and retention check (RC) due dates, and workout minutes that add to your water goal
 
 ---
 

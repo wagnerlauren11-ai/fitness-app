@@ -9,6 +9,7 @@ const EMPTY_DATA = {
   steps: [],     // { ts (noon of that day), steps }  (Health tab)
   bp: [],        // { ts, sys, dia, pulse, ... }      (Health tab, step 4.2)
   workouts: [],  // { ts, minutes, type, ... }        (Exercise trackers)
+  programs: {},  // { [exercise id]: { log: [...], criteria? } }  (step-by-step charts)
   settings: {
     waterWorkoutBonus: true,  // add 12 oz per 30 workout minutes
   },
