@@ -80,6 +80,7 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - [x] 4.11 Blood pressure trends (Blood pressure → 📊 Trends): low / average / high by time of day, by water before the reading, workout vs rest days, how you felt in each range, plus plain-language takeaways
 - [x] 5.2 Backup page (homepage → 💾 Backup): save a backup file to Files / iCloud Drive, restore it with a confirm step; homepage reminds you after 14 days without a backup
 - [x] 4.12 Pelvic floor (pregnancy) checklist (Exercise → Pregnancy → 🌸 Pelvic floor): 12 exercises you picked, tap to check off, pick an earlier date, this-week bars, an ⓘ button on each exercise that opens step-by-step how-to, what to try, and safety tips; counts on the Progress calendar and in backups
+- [x] Set up for any Claude account: CLAUDE.md (your preferences and how the app works) and tools/muscles.py (redraws the muscle pictures)
 
 ---
 
