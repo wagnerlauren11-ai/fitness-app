@@ -3,19 +3,19 @@
 Say **"what's next"** at any time to get the next step (or 3 options to pick from).
 
 ## Progress
-**Overall: 19 / 37 steps (51%)**
-`██████████░░░░░░░░░░` 51%
+**Overall: 20 / 37 steps (54%)**
+`███████████░░░░░░░░░` 54%
 
 | Group | Done |
 |---|---|
 | 1. Plan & Design | ✅ 11 / 11 |
-| 2. GitHub Setup | 4 / 5 |
+| 2. GitHub Setup | ✅ 5 / 5 |
 | 3. Build the Basics | ✅ 4 / 4 |
 | 4. Build the Trackers | 0 / 11 |
 | 5. Your Data | 0 / 3 |
 | 6. On Your Phone | 0 / 3 |
 
-**Current step:** 2.5 Turn on GitHub Pages
+**Current step:** 6.1 Add the app to your iPhone home screen
 
 ---
 
@@ -23,7 +23,7 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 ✅ All planning done!
 
 ## 2. GitHub Setup
-- [ ] 2.5 Turn on GitHub Pages so the app has a web address
+✅ All GitHub setup done!
 
 ## 3. Build the Basics
 ✅ All basics done!
@@ -71,6 +71,7 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - [x] 2.2 GitHub Desktop installed and signed in (private noreply email set)
 - [x] 2.3 Repository created in the Fitness App folder, first version saved
 - [x] 2.4 Published to GitHub: github.com/wagnerlauren11-ai/fitness-app (public)
+- [x] 2.5 GitHub Pages on: https://wagnerlauren11-ai.github.io/fitness-app/
 - [x] 3.1 Homepage: Water, Health, Exercise
 - [x] 3.2 Exercise page: Push, Pull, Legs, Core, Endurance, Walking, Yoga, Fitness class, Calisthenics
 - [x] 3.3 Back buttons and page switching
