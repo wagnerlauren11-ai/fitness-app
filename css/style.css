@@ -191,9 +191,6 @@ h2 { font-size: 13px; font-weight: 600; color: var(--text-soft); text-transform:
 .feel-emoji { font-size: 28px; }
 .feel-label { font-size: 15px; font-weight: 700; }
 .feel-desc { font-size: 11px; color: var(--text-soft); text-align: center; line-height: 1.25; }
-.arm-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.arm-btn { height: 42px; background: var(--bg); border: 2px solid var(--line); border-radius: 12px; font-size: 15px; color: var(--text); cursor: pointer; }
-.arm-btn.on { border-color: var(--exercise); background: #F7E6DC; font-weight: 600; }
 .bp-entry { gap: 8px; }
 .bp-entry-main { flex: 1; min-width: 0; }
 .bp-meta { margin-left: 0 !important; font-size: 12px !important; display: block; margin-top: 2px; }

@@ -73,7 +73,7 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - [x] 5.1 Entries save on your phone (nothing uploaded)
 - [x] 4.3 Weight tracker: log with date and note, latest + change, trend chart, history; sets the water goal
 - [x] 4.3b Step tracker (Health tab): daily total, editable goal, progress bar, 7-day average, week bars, history
-- [x] 4.2 Blood pressure tracker: color-coded Low / Average / High (your own ranges), How are you feeling? (Good / Okay / Bad), pulse, arm, time of day, history
+- [x] 4.2 Blood pressure tracker: color-coded Low / Average / High (your own ranges), How are you feeling? (Good / Okay / Bad), pulse, time of day, history (no arm option)
 - [x] 3.1 Homepage: Water, Health, Exercise
 - [x] 3.2 Exercise page: Push, Pull, Legs, Core, Endurance, Walking, Yoga, Fitness class, Calisthenics
 - [x] 3.3 Back buttons and page switching

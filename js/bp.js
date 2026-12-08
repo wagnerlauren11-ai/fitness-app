@@ -37,17 +37,12 @@ function timeOfDay(ts) {
   return "Night";
 }
 
-const bpForm = { feeling: null, arm: null };
+const bpForm = { feeling: null };
 
 function pickFeeling(id) {
   bpForm.feeling = id;
   document.querySelectorAll(".feel-btn").forEach(b => b.classList.toggle("on", b.dataset.id === id));
   document.getElementById("bp-err").textContent = "";
-}
-
-function pickArm(arm) {
-  bpForm.arm = arm;
-  document.querySelectorAll(".arm-btn").forEach(b => b.classList.toggle("on", b.dataset.arm === arm));
 }
 
 function nowLocalInput() {
@@ -78,9 +73,8 @@ function saveBP() {
   const note = val("bp-note").trim();
   store.data.bp.push({
     ts, sys, dia, ...(pulse && { pulse }),
-    feeling: bpForm.feeling, ...(bpForm.arm && { arm: bpForm.arm }), ...(note && { note }),
+    feeling: bpForm.feeling, ...(note && { note }),
   });
-  if (bpForm.arm) store.data.settings.lastArm = bpForm.arm;
   store.save();
   bpForm.feeling = null;
   render(true);
@@ -117,7 +111,6 @@ function bpChip(cat) {
 }
 
 function bpPage() {
-  if (bpForm.arm === null) bpForm.arm = store.data.settings.lastArm || null;
   const list = [...store.data.bp].sort((a, b) => b.ts - a.ts);
   const latest = list[0];
   const r = bpRanges();
@@ -165,10 +158,6 @@ function bpPage() {
           </button>`).join("")}
       </div>
 
-      <div class="q-label">Arm</div>
-      <div class="arm-row">
-        ${["Left", "Right"].map(a => `<button class="arm-btn${bpForm.arm === a ? " on" : ""}" data-arm="${a}" onclick="pickArm('${a}')">${a}</button>`).join("")}
-      </div>
 
       <div class="field-row">
         <label for="bp-when" class="field-label">When</label>
@@ -188,7 +177,7 @@ function bpPage() {
           <div class="entry bp-entry" style="border-left:5px solid ${BP_CATEGORIES[cat].color}">
             <div class="bp-entry-main">
               <div><span class="entry-oz">${x.sys}/${x.dia}</span>${x.pulse ? `<span class="entry-time">${x.pulse} bpm</span>` : ""} ${f ? `<span class="bp-feel" title="${f.label}">${f.emoji}</span>` : ""}</div>
-              <div class="entry-time bp-meta">${when(x.ts)} · ${timeOfDay(x.ts)}${x.arm ? ` · ${x.arm} arm` : ""}${x.note ? ` · ${x.note.replace(/[<>&]/g, "")}` : ""}</div>
+              <div class="entry-time bp-meta">${when(x.ts)} · ${timeOfDay(x.ts)}${x.note ? ` · ${x.note.replace(/[<>&]/g, "")}` : ""}</div>
             </div>
             ${bpChip(cat)}
             <button class="entry-del" aria-label="Delete reading ${x.sys}/${x.dia}" onclick="deleteBP(${x.ts})">✕</button>
