@@ -23,13 +23,13 @@ html, body {
   -webkit-tap-highlight-color: transparent;
   touch-action: manipulation; /* no double-tap zoom */
   -webkit-text-size-adjust: 100%;
+  overscroll-behavior: none; /* no rubber-band bounce when there's nothing to scroll */
 }
 
 #app {
   max-width: 480px;
   margin: 0 auto;
-  padding: calc(env(safe-area-inset-top) + 20px) 20px calc(env(safe-area-inset-bottom) + 32px);
-  min-height: 100vh;
+  padding: calc(env(safe-area-inset-top) + 20px) 20px calc(env(safe-area-inset-bottom) + 20px);
 }
 
 /* Header */
