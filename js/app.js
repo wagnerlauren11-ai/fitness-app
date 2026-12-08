@@ -1,6 +1,7 @@
 // Fitness & Health — main app
 // Pages are switched with the part of the address after "#", e.g. index.html#/exercise
 
+const APP_VERSION = "2026.12.07-1"; // shown at the bottom of the homepage
 const app = document.getElementById("app");
 let exercises = [];
 
@@ -60,7 +61,8 @@ function homePage() {
         <span><span class="label">Exercise</span><span class="sub">Gym days and activities</span></span>
         <span class="chev">›</span>
       </button>
-    </div>`;
+    </div>
+    <p class="version">Version ${APP_VERSION}</p>`;
 }
 
 function exercisePage() {
