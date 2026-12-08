@@ -307,3 +307,13 @@ h2 { font-size: 13px; font-weight: 600; color: var(--text-soft); text-transform:
 .feel-table th:first-child, .feel-table td:first-child { width: 31%; }
 .ft-pct { display: block; font-size: 11px; color: var(--text-soft); font-weight: 400; }
 .tr-foot { margin-top: 12px; text-align: center; }
+
+/* ---------- Backup ---------- */
+.backup-link { display: block; margin: 22px auto 0; background: none; border: none; color: var(--text-soft); font-size: 14px; cursor: pointer; text-decoration: underline; font-family: inherit; }
+.backup-link.due { color: #8A3E1E; font-weight: 600; background: #F7E0D2; border-radius: 999px; padding: 8px 16px; text-decoration: none; }
+.backup-counts { display: grid; gap: 4px; font-size: 14px; }
+.backup-counts div { display: flex; justify-content: space-between; }
+.backup-msg { color: #3B4D2C; font-weight: 600; font-size: 14px; }
+.backup-msg:empty, .form-card .error:empty { display: none; }
+.restore-btn { margin: 0; height: 46px; font-weight: 600; }
+.version { margin-top: 12px; }

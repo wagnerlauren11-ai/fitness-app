@@ -1,7 +1,7 @@
 // Fitness & Health — main app
 // Pages are switched with the part of the address after "#", e.g. index.html#/exercise
 
-const APP_VERSION = "2026.12.07-9"; // shown at the bottom of the homepage
+const APP_VERSION = "2026.12.07-10"; // shown at the bottom of the homepage
 const app = document.getElementById("app");
 let exercises = [];
 
@@ -62,6 +62,7 @@ function homePage() {
         <span class="chev">›</span>
       </button>
     </div>
+    <button class="backup-link${backupDue() ? " due" : ""}" onclick="go('/backup')">💾 ${backupDue() ? "Time to back up your data" : "Backup"} · last ${lastBackupText()}</button>
     <p class="version">Version ${APP_VERSION}</p>`;
 }
 
@@ -108,6 +109,7 @@ function render(keepScroll = false) {
   else if (path === "/exercise") html = exercisePage();
   else if (path === "/water") html = waterPage();
   else if (path === "/health") html = healthPage();
+  else if (path === "/backup") html = backupPage();
   else if (path === "/health/weight") html = weightPage();
   else if (path === "/health/steps") html = stepsPage();
   else if (path === "/health/bp") html = bpPage();

@@ -3,8 +3,8 @@
 Say **"what's next"** at any time to get the next step (or 3 options to pick from).
 
 ## Progress
-**Overall: 35 / 39 steps (90%)**
-`██████████████████░░` 90%
+**Overall: 36 / 39 steps (92%)**
+`██████████████████░░` 92%
 
 | Group | Done |
 |---|---|
@@ -12,10 +12,10 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 | 2. GitHub Setup | ✅ 5 / 5 |
 | 3. Build the Basics | ✅ 4 / 4 |
 | 4. Build the Trackers | ✅ 12 / 12 |
-| 5. Your Data | 1 / 3 |
+| 5. Your Data | 2 / 3 |
 | 6. On Your Phone | 2 / 4 |
 
-**Current step:** 5.2 Backup / export your data
+**Current step:** 6.3 Set up reminders on your iPhone
 
 ---
 
@@ -32,7 +32,6 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 ✅ All trackers built!
 
 ## 5. Your Data
-- [ ] 5.2 Backup / export your data
 - [ ] 5.3 Bring in your old data from Numbers (optional)
 
 ## 6. On Your Phone
@@ -79,6 +78,7 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - [x] 4.9 Walking, Yoga, Fitness class and Calisthenics logs: 7-day summary, quick-pick of past class names / styles / exercises, effort 1–10, history; minutes add to your water goal
 - [x] 4.10 Progress page (Exercise → 📈 Progress): 5-week activity calendar, workout minutes this week, steps mastered per day type, what you're working on, recently mastered steps, retention checks due
 - [x] 4.11 Blood pressure trends (Blood pressure → 📊 Trends): low / average / high by time of day, by water before the reading, workout vs rest days, how you felt in each range, plus plain-language takeaways
+- [x] 5.2 Backup page (homepage → 💾 Backup): save a backup file to Files / iCloud Drive, restore it with a confirm step; homepage reminds you after 14 days without a backup
 
 ---
 
