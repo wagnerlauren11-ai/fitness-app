@@ -3,8 +3,8 @@
 Say **"what's next"** at any time to get the next step (or 3 options to pick from).
 
 ## Progress
-**Overall: 20 / 37 steps (54%)**
-`███████████░░░░░░░░░` 54%
+**Overall: 21 / 38 steps (55%)**
+`███████████░░░░░░░░░` 55%
 
 | Group | Done |
 |---|---|
@@ -13,9 +13,9 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 | 3. Build the Basics | ✅ 4 / 4 |
 | 4. Build the Trackers | 0 / 11 |
 | 5. Your Data | 0 / 3 |
-| 6. On Your Phone | 0 / 3 |
+| 6. On Your Phone | 1 / 4 |
 
-**Current step:** 6.1 Add the app to your iPhone home screen
+**Current step:** Learn to push updates, then 4.1 Water tracker
 
 ---
 
@@ -47,9 +47,9 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - [ ] 5.3 Bring in your old data from Numbers (optional)
 
 ## 6. On Your Phone
-- [ ] 6.1 Add the app to your iPhone home screen
-- [ ] 6.2 Set up reminders on your iPhone
-- [ ] 6.3 Test a full week of real use and list changes you want
+- [ ] 6.2 Terracotta app icon for your home screen
+- [ ] 6.3 Set up reminders on your iPhone
+- [ ] 6.4 Test a full week of real use and list changes you want
 
 ---
 
@@ -72,6 +72,7 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - [x] 2.3 Repository created in the Fitness App folder, first version saved
 - [x] 2.4 Published to GitHub: github.com/wagnerlauren11-ai/fitness-app (public)
 - [x] 2.5 GitHub Pages on: https://wagnerlauren11-ai.github.io/fitness-app/
+- [x] 6.1 App added to your iPhone home screen
 - [x] 3.1 Homepage: Water, Health, Exercise
 - [x] 3.2 Exercise page: Push, Pull, Legs, Core, Endurance, Walking, Yoga, Fitness class, Calisthenics
 - [x] 3.3 Back buttons and page switching
