@@ -288,3 +288,22 @@ h2 { font-size: 13px; font-weight: 600; color: var(--text-soft); text-transform:
 .prog-num { font-size: 13px; color: var(--text-soft); font-weight: 500; }
 .prog-day .progress { display: block; margin: 6px 0 0; }
 .prog-day .progress-fill { display: block; }
+
+/* ---------- BP trends ---------- */
+.tr-link { margin-top: 12px; }
+.tr-card { gap: 14px; }
+.tr-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 6px; }
+.tr-label { font-size: 15px; font-weight: 600; white-space: nowrap; }
+.tr-avg { font-size: 12px; color: var(--text-soft); text-align: right; }
+.tr-low { color: #2E4A61; font-weight: 700; }
+.tr-bar { display: flex; height: 12px; border-radius: 6px; overflow: hidden; background: #F5E8DF; }
+.tr-bar.big { height: 16px; margin: 12px 0 8px; border-radius: 8px; }
+.tr-bar span { display: block; height: 100%; }
+.tr-legend { display: flex; gap: 14px; font-size: 13px; color: var(--text-soft); }
+.tr-legend > span { display: inline-flex; align-items: center; gap: 5px; }
+.tr-notes { margin: 12px 0 0; padding: 12px 0 0 18px; border-top: 1px solid var(--line); font-size: 14px; line-height: 1.45; }
+.tr-notes li { margin: 4px 0; }
+.feel-table td { white-space: normal; padding: 9px 4px; }
+.feel-table th:first-child, .feel-table td:first-child { width: 31%; }
+.ft-pct { display: block; font-size: 11px; color: var(--text-soft); font-weight: 400; }
+.tr-foot { margin-top: 12px; text-align: center; }

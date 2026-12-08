@@ -3,19 +3,19 @@
 Say **"what's next"** at any time to get the next step (or 3 options to pick from).
 
 ## Progress
-**Overall: 34 / 39 steps (87%)**
-`█████████████████░░░` 87%
+**Overall: 35 / 39 steps (90%)**
+`██████████████████░░` 90%
 
 | Group | Done |
 |---|---|
 | 1. Plan & Design | ✅ 11 / 11 |
 | 2. GitHub Setup | ✅ 5 / 5 |
 | 3. Build the Basics | ✅ 4 / 4 |
-| 4. Build the Trackers | 11 / 12 |
+| 4. Build the Trackers | ✅ 12 / 12 |
 | 5. Your Data | 1 / 3 |
 | 6. On Your Phone | 2 / 4 |
 
-**Current step:** 4.11 Blood pressure trends
+**Current step:** 5.2 Backup / export your data
 
 ---
 
@@ -29,7 +29,7 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 ✅ All basics done!
 
 ## 4. Build the Trackers
-- [ ] 4.11 Blood pressure trends: when BP is low by time of day, how water and exercise affect it, and how you felt at each range
+✅ All trackers built!
 
 ## 5. Your Data
 - [ ] 5.2 Backup / export your data
@@ -78,6 +78,7 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - [x] 4.8 Endurance tracker for elliptical, bike, stairs and treadmill (walking moves to 4.9); plus "Program mastered" and retention check (RC) due dates, and workout minutes that add to your water goal
 - [x] 4.9 Walking, Yoga, Fitness class and Calisthenics logs: 7-day summary, quick-pick of past class names / styles / exercises, effort 1–10, history; minutes add to your water goal
 - [x] 4.10 Progress page (Exercise → 📈 Progress): 5-week activity calendar, workout minutes this week, steps mastered per day type, what you're working on, recently mastered steps, retention checks due
+- [x] 4.11 Blood pressure trends (Blood pressure → 📊 Trends): low / average / high by time of day, by water before the reading, workout vs rest days, how you felt in each range, plus plain-language takeaways
 
 ---
 

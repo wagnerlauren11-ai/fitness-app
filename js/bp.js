@@ -137,6 +137,13 @@ function bpPage() {
     ${backButton("/health", "Health")}
     <h1>🩺 Blood pressure</h1>
     ${latestCard}
+    <div class="list tr-link">
+      <button class="row" onclick="go('/health/bp/trends')">
+        <span class="icon">📊</span>
+        <span><span class="label">Trends</span><span class="sub">Time of day, water, exercise, and how you felt</span></span>
+        <span class="chev">›</span>
+      </button>
+    </div>
 
     <h2>New reading</h2>
     <div class="form-card">

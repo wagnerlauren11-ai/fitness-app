@@ -1,7 +1,7 @@
 // Fitness & Health — main app
 // Pages are switched with the part of the address after "#", e.g. index.html#/exercise
 
-const APP_VERSION = "2026.12.07-8"; // shown at the bottom of the homepage
+const APP_VERSION = "2026.12.07-9"; // shown at the bottom of the homepage
 const app = document.getElementById("app");
 let exercises = [];
 
@@ -111,6 +111,7 @@ function render(keepScroll = false) {
   else if (path === "/health/weight") html = weightPage();
   else if (path === "/health/steps") html = stepsPage();
   else if (path === "/health/bp") html = bpPage();
+  else if (path === "/health/bp/trends") html = bpTrendsPage();
   else if (path === "/exercise/progress") html = progressPage();
   else if (path.startsWith("/exercise/")) {
     const [, , typeId, exPart] = path.split("/");
