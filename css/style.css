@@ -319,8 +319,16 @@ h2 { font-size: 13px; font-weight: 600; color: var(--text-soft); text-transform:
 .version { margin-top: 12px; }
 
 /* ---------- Pelvic floor checklist ---------- */
-.check-row { align-items: flex-start; text-align: left; }
-.check-box { flex: none; width: 28px; height: 28px; margin-top: 1px; border: 2px solid var(--line); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; color: #fff; background: var(--bg); }
-.check-row.on { background: #F3F7EF; border-color: #C9D8BC; }
-.check-row.on .check-box { background: #8FA876; border-color: #8FA876; }
-.check-tip { display: block; font-size: 12px; color: var(--text-soft); margin-top: 4px; line-height: 1.35; }
+.check-item { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+.check-item.on { background: #F3F7EF; border-color: #C9D8BC; }
+.check-row { display: flex; align-items: center; gap: 12px; width: 100%; padding: 14px 56px 14px 14px; background: none; border: none; text-align: left; color: var(--text); font-family: inherit; cursor: pointer; }
+.check-row .label { font-size: 17px; font-weight: 600; }
+.check-box { flex: none; width: 28px; height: 28px; border: 2px solid var(--line); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; color: #fff; background: var(--bg); }
+.check-item.on .check-box { background: #8FA876; border-color: #8FA876; }
+.info-btn { position: absolute; top: 12px; right: 12px; width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--line); background: var(--bg); color: var(--text-soft); font: italic 700 16px Georgia, serif; cursor: pointer; }
+.check-item.open .info-btn { font: 600 14px -apple-system, sans-serif; background: #F5E8DF; }
+.info-panel { padding: 0 16px 14px 54px; font-size: 14px; line-height: 1.45; }
+.info-panel ol { margin: 0 0 8px; padding-left: 18px; }
+.info-panel li { margin: 3px 0; }
+.info-try { margin-top: 6px; }
+.info-tip { margin-top: 6px; color: var(--text-soft); }

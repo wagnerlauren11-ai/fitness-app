@@ -1,7 +1,7 @@
 // Fitness & Health — main app
 // Pages are switched with the part of the address after "#", e.g. index.html#/exercise
 
-const APP_VERSION = "2026.12.07-11"; // shown at the bottom of the homepage
+const APP_VERSION = "2026.12.07-12"; // shown at the bottom of the homepage
 const app = document.getElementById("app");
 let exercises = [];
 
