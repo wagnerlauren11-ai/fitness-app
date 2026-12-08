@@ -145,7 +145,7 @@ h2 { font-size: 13px; font-weight: 600; color: var(--text-soft); text-transform:
 .stat-change { font-size: 14px; font-weight: 600; margin-top: 6px; }
 .stat-link { font-size: 14px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
 
-.form-card { display: grid; gap: 10px; }
+.form-card { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
 .field-row { display: flex; align-items: center; gap: 8px; }
 .field-label { font-size: 15px; color: var(--text-soft); min-width: 44px; }
 .form-card input {
@@ -172,3 +172,36 @@ h2 { font-size: 13px; font-weight: 600; color: var(--text-soft); text-transform:
 .progress-fill.hit { background: var(--exercise); }
 .hint { font-size: 13px; color: var(--text-soft); margin: 0; }
 .form-card .other-add { flex: none; }
+
+/* ---------- Blood pressure ---------- */
+.bp-latest-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.bp-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.bp-dot { width: 9px; height: 9px; border-radius: 50%; }
+.bp-nums { display: flex; align-items: flex-end; gap: 8px; }
+.bp-num { display: flex; flex-direction: column; gap: 4px; flex: 1; min-width: 0; font-size: 13px; color: var(--text-soft); }
+.form-card .bp-num input { flex: none; width: 100%; height: 52px; font-size: 22px; font-weight: 600; text-align: center; }
+.bp-slash { font-size: 28px; color: var(--text-soft); padding-bottom: 6px; }
+.q-label { font-size: 15px; font-weight: 600; margin-top: 4px; }
+.feel-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.feel-btn {
+  display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 10px 4px;
+  background: var(--bg); border: 2px solid var(--line); border-radius: 14px; color: var(--text); cursor: pointer;
+}
+.feel-btn.on { border-color: var(--exercise); background: #F7E6DC; }
+.feel-emoji { font-size: 28px; }
+.feel-label { font-size: 15px; font-weight: 700; }
+.feel-desc { font-size: 11px; color: var(--text-soft); text-align: center; line-height: 1.25; }
+.arm-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.arm-btn { height: 42px; background: var(--bg); border: 2px solid var(--line); border-radius: 12px; font-size: 15px; color: var(--text); cursor: pointer; }
+.arm-btn.on { border-color: var(--exercise); background: #F7E6DC; font-weight: 600; }
+.bp-entry { gap: 8px; }
+.bp-entry-main { flex: 1; min-width: 0; }
+.bp-meta { margin-left: 0 !important; font-size: 12px !important; display: block; margin-top: 2px; }
+.bp-feel { font-size: 16px; margin-left: 4px; }
+.bp-entry .entry-del { margin-left: 0; }
+.range-row { display: grid; grid-template-columns: 84px 1fr 56px 10px 56px; align-items: center; gap: 6px; font-size: 14px; color: var(--text-soft); }
+.range-row .bp-chip { justify-content: flex-start; }
+.form-card .range-row input { flex: none; width: 56px; height: 40px; padding: 0 4px; text-align: center; font-size: 16px; }
+.range-mid { font-style: italic; grid-column: 2 / -1; }
+.range-btns { display: grid; gap: 8px; }
+.range-btns .undo { margin: 0; justify-self: center; border: none; color: var(--text-soft); font-size: 14px; text-decoration: underline; }

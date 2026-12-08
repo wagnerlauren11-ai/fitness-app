@@ -1,7 +1,7 @@
 // Fitness & Health — main app
 // Pages are switched with the part of the address after "#", e.g. index.html#/exercise
 
-const APP_VERSION = "2026.12.07-3"; // shown at the bottom of the homepage
+const APP_VERSION = "2026.12.07-4"; // shown at the bottom of the homepage
 const app = document.getElementById("app");
 let exercises = [];
 
@@ -103,7 +103,7 @@ function render(keepScroll = false) {
   else if (path === "/health") html = healthPage();
   else if (path === "/health/weight") html = weightPage();
   else if (path === "/health/steps") html = stepsPage();
-  else if (path === "/health/bp") html = comingSoon("🩺 Blood pressure", "/health", "Health", "Checklist step 4.2");
+  else if (path === "/health/bp") html = bpPage();
   else if (path.startsWith("/exercise/")) {
     const t = EXERCISE_TYPES.find(x => x.id === path.split("/")[2]);
     html = t ? comingSoon(`${t.icon} ${t.label}`, "/exercise", "Exercise", "This tracker gets built in checklist group 4")

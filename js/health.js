@@ -12,13 +12,15 @@ function sortedWeights() {
 function healthPage() {
   const w = sortedWeights()[0];
   const weightSub = w ? `${w.lbs} lbs · ${fmtDate(w.ts)}` : "No weight logged yet";
+  const bpLast = [...store.data.bp].sort((a, b) => b.ts - a.ts)[0];
+  const bpSub = bpLast ? `${bpLast.sys}/${bpLast.dia} · ${BP_CATEGORIES[bpCategory(bpLast.sys, bpLast.dia)].label} · ${fmtDate(bpLast.ts)}` : "Readings, ranges, and how you feel";
   return `
     ${backButton("/", "Home")}
     <h1>❤️ Health</h1>
     <div class="list">
       <button class="row" onclick="go('/health/bp')">
         <span class="icon">🩺</span>
-        <span><span class="label">Blood pressure</span><span class="sub">Readings, ranges, and how you feel</span></span>
+        <span><span class="label">Blood pressure</span><span class="sub">${bpSub}</span></span>
         <span class="chev">›</span>
       </button>
       <button class="row" onclick="go('/health/weight')">

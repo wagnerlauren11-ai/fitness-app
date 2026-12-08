@@ -3,19 +3,19 @@
 Say **"what's next"** at any time to get the next step (or 3 options to pick from).
 
 ## Progress
-**Overall: 26 / 39 steps (67%)**
-`█████████████░░░░░░░` 67%
+**Overall: 27 / 39 steps (69%)**
+`██████████████░░░░░░` 69%
 
 | Group | Done |
 |---|---|
 | 1. Plan & Design | ✅ 11 / 11 |
 | 2. GitHub Setup | ✅ 5 / 5 |
 | 3. Build the Basics | ✅ 4 / 4 |
-| 4. Build the Trackers | 3 / 12 |
+| 4. Build the Trackers | 4 / 12 |
 | 5. Your Data | 1 / 3 |
 | 6. On Your Phone | 2 / 4 |
 
-**Current step:** 4.2 Blood pressure tracker
+**Current step:** 4.4 Push / Pull / Legs tracker
 
 ---
 
@@ -29,7 +29,6 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 ✅ All basics done!
 
 ## 4. Build the Trackers
-- [ ] 4.2 Blood pressure tracker: color-coded Low / Average / High (ranges you set yourself), plus a "How are you feeling?" question (Good / Okay / Bad)
 - [ ] 4.4 Push / Pull / Legs tracker with baseline, introduced, mastered
 - [ ] 4.5 Mastery criteria shown at the bottom of each exercise, and editable on your phone
 - [ ] 4.6 Muscle group picture shown at the top of each day
@@ -74,6 +73,7 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - [x] 5.1 Entries save on your phone (nothing uploaded)
 - [x] 4.3 Weight tracker: log with date and note, latest + change, trend chart, history; sets the water goal
 - [x] 4.3b Step tracker (Health tab): daily total, editable goal, progress bar, 7-day average, week bars, history
+- [x] 4.2 Blood pressure tracker: color-coded Low / Average / High (your own ranges), How are you feeling? (Good / Okay / Bad), pulse, arm, time of day, history
 - [x] 3.1 Homepage: Water, Health, Exercise
 - [x] 3.2 Exercise page: Push, Pull, Legs, Core, Endurance, Walking, Yoga, Fitness class, Calisthenics
 - [x] 3.3 Back buttons and page switching
