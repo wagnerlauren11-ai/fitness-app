@@ -3,15 +3,15 @@
 Say **"what's next"** at any time to get the next step (or 3 options to pick from).
 
 ## Progress
-**Overall: 36 / 39 steps (92%)**
-`██████████████████░░` 92%
+**Overall: 37 / 40 steps (93%)**
+`███████████████████░` 93%
 
 | Group | Done |
 |---|---|
 | 1. Plan & Design | ✅ 11 / 11 |
 | 2. GitHub Setup | ✅ 5 / 5 |
 | 3. Build the Basics | ✅ 4 / 4 |
-| 4. Build the Trackers | ✅ 12 / 12 |
+| 4. Build the Trackers | ✅ 13 / 13 |
 | 5. Your Data | 2 / 3 |
 | 6. On Your Phone | 2 / 4 |
 
@@ -79,6 +79,7 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - [x] 4.10 Progress page (Exercise → 📈 Progress): 5-week activity calendar, workout minutes this week, steps mastered per day type, what you're working on, recently mastered steps, retention checks due
 - [x] 4.11 Blood pressure trends (Blood pressure → 📊 Trends): low / average / high by time of day, by water before the reading, workout vs rest days, how you felt in each range, plus plain-language takeaways
 - [x] 5.2 Backup page (homepage → 💾 Backup): save a backup file to Files / iCloud Drive, restore it with a confirm step; homepage reminds you after 14 days without a backup
+- [x] 4.12 Pelvic floor (pregnancy) checklist (Exercise → Pregnancy → 🌸 Pelvic floor): 12 exercises you picked, tap to check off, pick an earlier date, this-week bars, safety tips; counts on the Progress calendar and in backups
 
 ---
 

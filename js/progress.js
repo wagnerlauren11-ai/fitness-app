@@ -9,6 +9,7 @@ function activeDays() {
     const ex = findExercise(id);
     if (ex) p.log.forEach(e => add(e.ts, ex.day));
   });
+  Object.entries(store.data.checks || {}).forEach(([k, l]) => { if (l.length) (days[k] = days[k] || new Set()).add("Pelvic floor"); });
   return days;
 }
 

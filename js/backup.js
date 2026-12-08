@@ -2,7 +2,7 @@
 // Your entries live only on this phone. This saves them to a file you keep (Files, iCloud Drive, email to yourself)
 // and can load that file back. Nothing is sent anywhere by the app.
 
-const BACKUP_KEYS = ["water", "weights", "steps", "bp", "workouts", "programs", "settings"];
+const BACKUP_KEYS = ["water", "weights", "steps", "bp", "workouts", "programs", "checks", "settings"];
 const BACKUP_REMIND_DAYS = 14;
 
 function backupCounts(d) {
@@ -14,6 +14,7 @@ function backupCounts(d) {
     ["BP readings", (d.bp || []).length],
     ["Workouts and activities", (d.workouts || []).length],
     ["Step-by-step entries", programEntries],
+    ["Pelvic floor check-offs", Object.values(d.checks || {}).reduce((s, l) => s + l.length, 0)],
   ];
 }
 

@@ -1,7 +1,7 @@
 // Fitness & Health — main app
 // Pages are switched with the part of the address after "#", e.g. index.html#/exercise
 
-const APP_VERSION = "2026.12.07-10"; // shown at the bottom of the homepage
+const APP_VERSION = "2026.12.07-11"; // shown at the bottom of the homepage
 const app = document.getElementById("app");
 let exercises = [];
 
@@ -17,6 +17,7 @@ const EXERCISE_TYPES = [
   { id: "yoga",         icon: "🧘", label: "Yoga",          sub: "Minutes and style" },
   { id: "class",        icon: "🎽", label: "Fitness class", sub: "Class name, minutes, effort" },
   { id: "calisthenics", icon: "🤸", label: "Calisthenics",  sub: "Exercise, sets, reps" },
+  { id: "pelvic",       icon: "🌸", label: "Pelvic floor",  sub: "Pregnancy checklist", checklist: true },
 ];
 
 // ---------- helpers ----------
@@ -77,7 +78,9 @@ function exercisePage() {
       </button>`;
   };
   const gym = EXERCISE_TYPES.filter(t => t.day && t.day !== "Endurance");
-  const other = EXERCISE_TYPES.filter(t => !t.day || t.day === "Endurance");
+  const other = EXERCISE_TYPES.filter(t => (!t.day || t.day === "Endurance") && !t.checklist);
+  const pelvic = EXERCISE_TYPES.find(t => t.id === "pelvic");
+  const pfDone = checksOn(dayKey()).length;
   return `
     ${backButton("/", "Home")}
     <h1>Exercise</h1>
@@ -91,7 +94,9 @@ function exercisePage() {
     <h2>Gym days</h2>
     <div class="list">${gym.map(row).join("")}</div>
     <h2>Cardio and activities</h2>
-    <div class="list">${other.map(row).join("")}</div>`;
+    <div class="list">${other.map(row).join("")}</div>
+    <h2>Pregnancy</h2>
+    <div class="list">${row({ ...pelvic, sub: pfDone ? `${pfDone} of ${PELVIC.length} done today` : `${PELVIC.length} exercises · tap to check off` })}</div>`;
 }
 
 function comingSoon(title, back, backText, note) {
@@ -115,6 +120,7 @@ function render(keepScroll = false) {
   else if (path === "/health/bp") html = bpPage();
   else if (path === "/health/bp/trends") html = bpTrendsPage();
   else if (path === "/exercise/progress") html = progressPage();
+  else if (path === "/exercise/pelvic") html = pelvicPage();
   else if (path.startsWith("/exercise/")) {
     const [, , typeId, exPart] = path.split("/");
     const t = EXERCISE_TYPES.find(x => x.id === typeId);
