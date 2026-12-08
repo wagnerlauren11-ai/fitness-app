@@ -15,7 +15,7 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 | 5. Your Data | 2 / 3 |
 | 6. On Your Phone | 2 / 4 |
 
-**Current step:** 6.3 Set up reminders on your iPhone
+**Current step:** 6.4 Test a full week (Dec 7 → Dec 14)
 
 ---
 
@@ -35,8 +35,8 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - [ ] 5.3 Bring in your old data from Numbers (optional)
 
 ## 6. On Your Phone
-- [ ] 6.3 Set up reminders on your iPhone
-- [ ] 6.4 Test a full week of real use and list changes you want
+- [ ] 6.4 Test a full week of real use and list changes you want ← **now** (started Dec 7, check in Dec 14)
+- [ ] 6.3 Set up reminders on your iPhone ⏸ saved for later (steps are in the Notes below)
 
 ---
 
@@ -90,3 +90,16 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - Criteria are different for each exercise (full list in EXERCISES.md) and must be editable in the app
 - Uneven steps rule: follow the first trend at the top of the chart and drop the part that changes
 - Start with a clean slate (no old dates)
+
+## 🔔 Reminder steps (for 6.3, whenever you're ready)
+Blood pressure, 8:00 AM daily, in the iPhone **Shortcuts** app:
+1. Open **Shortcuts** → tap **Automation** (bottom middle) → tap **+** (top right) or **New Automation**
+2. Tap **Time of Day** → set **8:00 AM**, Repeat **Daily**, pick **Run Immediately**, turn **off** Notify When Run → **Next**
+3. Tap **New Blank Automation** → search **Show Notification** → tap it
+4. Tap **Hello World!** → type **🩺 Time to check your blood pressure** → **Done**
+
+Water reminders come next (same steps, different times and text).
+
+## 📓 Test week notes (6.4)
+Write down anything that feels slow, confusing, missing, or wrong while you use the app. Tell Claude and they'll go on this list.
+- 
