@@ -110,6 +110,10 @@ function render(keepScroll = false) {
 
 window.addEventListener("hashchange", () => render());
 
+// Turn off pinch-to-zoom (iPhone Safari ignores the viewport setting on its own)
+["gesturestart", "gesturechange", "gestureend"].forEach(t =>
+  document.addEventListener(t, e => e.preventDefault(), { passive: false }));
+
 fetch("data/exercises.json")
   .then(r => r.json())
   .then(d => { exercises = d.exercises; })
