@@ -3,19 +3,19 @@
 Say **"what's next"** at any time to get the next step (or 3 options to pick from).
 
 ## Progress
-**Overall: 24 / 38 steps (63%)**
-`█████████████░░░░░░░` 63%
+**Overall: 25 / 38 steps (66%)**
+`█████████████░░░░░░░` 66%
 
 | Group | Done |
 |---|---|
 | 1. Plan & Design | ✅ 11 / 11 |
 | 2. GitHub Setup | ✅ 5 / 5 |
 | 3. Build the Basics | ✅ 4 / 4 |
-| 4. Build the Trackers | 1 / 11 |
+| 4. Build the Trackers | 2 / 11 |
 | 5. Your Data | 1 / 3 |
 | 6. On Your Phone | 2 / 4 |
 
-**Current step:** Push the Water tracker, then 4.3 Weight tracker
+**Current step:** 4.2 Blood pressure tracker
 
 ---
 
@@ -30,7 +30,6 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 
 ## 4. Build the Trackers
 - [ ] 4.2 Blood pressure tracker: color-coded Low / Average / High (ranges you set yourself), plus a "How are you feeling?" question (Good / Okay / Bad)
-- [ ] 4.3 Weight tracker (Health tab); latest weight sets the water goal and bodyweight mastery targets
 - [ ] 4.4 Push / Pull / Legs tracker with baseline, introduced, mastered
 - [ ] 4.5 Mastery criteria shown at the bottom of each exercise, and editable on your phone
 - [ ] 4.6 Muscle group picture shown at the top of each day
@@ -73,6 +72,7 @@ Say **"what's next"** at any time to get the next step (or 3 options to pick fro
 - [x] 6.2 Terracotta app icon (heart, dumbbell, water drop) and full-screen app settings
 - [x] 4.1 Water tracker: goal ring (weight ÷ 2 + workout bonus), +8/+12/+16/+24 and Other, undo, today's list, this-week bars
 - [x] 5.1 Entries save on your phone (nothing uploaded)
+- [x] 4.3 Weight tracker: log with date and note, latest + change, trend chart, history; sets the water goal
 - [x] 3.1 Homepage: Water, Health, Exercise
 - [x] 3.2 Exercise page: Push, Pull, Legs, Core, Endurance, Walking, Yoga, Fitness class, Calisthenics
 - [x] 3.3 Back buttons and page switching
